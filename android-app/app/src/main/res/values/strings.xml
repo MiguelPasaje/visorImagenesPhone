@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">VisorFlashGrid</string>
+    <string name="permission_needed">Se necesita permiso para leer tus fotos locales.</string>
+    <string name="grant_permission">Permitir acceso</string>
+    <string name="partial_access_banner">Acceso limitado a algunas fotos</string>
+    <string name="manage_access">Ampliar</string>
+    <string name="empty_gallery">No se encontraron imágenes para este filtro.</string>
+    <string name="share">Compartir</string>
+    <string name="share_clean">Sin EXIF</string>
+    <string name="delete">Eliminar</string>
+    <string name="trash">Papelera</string>
+    <string name="info">Info</string>
+    <string name="back">Volver</string>
+    <string name="tab_photos">Fotos</string>
+    <string name="tab_albums">Álbumes</string>
+    <string name="tab_videos">Videos</string>
+    <string name="tab_favorites">Favoritos</string>
+    <string name="search_hint">Buscar por nombre o carpeta (ej. whatsapp)...</string>
+</resources>

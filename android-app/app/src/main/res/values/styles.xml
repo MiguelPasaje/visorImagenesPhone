@@ -1,0 +1,49 @@
+<resources>
+    <style name="Theme.VisorRapido" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:navigationBarColor">@color/bg_surface</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.VisorRapido.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.VisorRapido.Dialog</item>
+    </style>
+
+    <style name="Theme.VisorRapido.Viewer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.VisorRapido.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.VisorRapido.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.VisorRapido.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.VisorRapido.BottomSheet</item>
+    </style>
+
+    <style name="Widget.VisorRapido.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/bg_surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.VisorRapido.Sheet</item>
+    </style>
+
+    <style name="ShapeAppearance.VisorRapido.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">22dp</item>
+        <item name="cornerSizeTopRight">22dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.VisorRapido.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:background">@color/bg_surface</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.VisorRapido.Dialog</item>
+    </style>
+
+    <style name="ShapeAppearance.VisorRapido.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+</resources>

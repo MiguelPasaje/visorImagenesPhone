@@ -1,0 +1,30 @@
+[package]
+name = "photo_core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "photo_core"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi_bindgen.rs"
+
+[dependencies]
+uniffi = { version = "0.33.0", features = ["cli"] }
+thiserror = "2.0"
+redb = "5.0.1"
+serde = { version = "1.0", features = ["derive"] }
+bincode = "1.3"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "gif"] }
+fast_image_resize = { version = "6.2.0", features = ["image"] }
+kamadak-exif = "0.6.2"
+rayon = "1.12.0"
+lru = "0.16"
+log = "0.4"
+chacha20poly1305 = "0.11.0"
+getrandom = "0.4"
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = "0.15"

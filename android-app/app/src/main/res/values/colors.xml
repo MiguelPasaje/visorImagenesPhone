@@ -1,0 +1,14 @@
+<resources>
+    <color name="bg_primary">#0B0D11</color>
+    <color name="bg_surface">#151820</color>
+    <color name="bg_elevated">#1D222D</color>
+    <color name="bg_chip">#1F242E</color>
+    <color name="bg_placeholder">#161920</color>
+    <color name="stroke_subtle">#26FFFFFF</color>
+    <color name="text_primary">#F4F6FA</color>
+    <color name="text_secondary">#9AA3B2</color>
+    <color name="accent">#5EA8FF</color>
+    <color name="accent_soft">#265EA8FF</color>
+    <color name="danger">#FF6B72</color>
+    <color name="favorite">#FFD166</color>
+</resources>

@@ -1,0 +1,36 @@
+# Rust build artifacts
+rust-core/target/
+**/*.rs.bk
+*.pdb
+
+# Android & Gradle
+android-app/.gradle/
+android-app/.kotlin/
+android-app/**/build/
+android-app/**/.cxx/
+android-app/local.properties
+android-app/.idea/
+android-app/*.iml
+android-app/captures/
+
+# Native compiled libs & generated UniFFI bindings (rebuilt via build-rust.ps1)
+android-app/app/src/main/jniLibs/
+android-app/app/src/main/java/uniffi/
+*.so
+*.dll
+*.dylib
+
+# Signing keys & secrets (never commit to GitHub)
+android-app/keystore/
+android-app/keystore.properties
+*.keystore
+*.jks
+
+# Packaged artifacts
+*.apk
+*.aab
+*.ap_
+
+# OS / Editor
+.DS_Store
+Thumbs.db

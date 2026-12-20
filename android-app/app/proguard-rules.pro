@@ -1,0 +1,7 @@
+-keep class com.sun.jna.** { *; }
+-keep class * implements com.sun.jna.** { *; }
+-keep class uniffi.** { *; }
+-keepclassmembers class uniffi.** { *; }
+-dontwarn java.awt.**
+-dontwarn javax.naming.**
+-dontwarn com.sun.jna.**
